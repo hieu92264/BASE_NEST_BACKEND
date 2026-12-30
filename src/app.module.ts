@@ -1,6 +1,7 @@
 import { Module } from '@nestjs/common'
+import { ConfigModule } from './modules/config/config.module.js';
 
 @Module({
-  imports: [],
+  imports: [ConfigModule],
 })
 export class AppModule {}
